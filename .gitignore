@@ -1,0 +1,8 @@
+# Scratch / working files not needed for deployment
+scratch/
+design_handoff_site/
+formatted_index.html
+
+# OS files
+.DS_Store
+Thumbs.db

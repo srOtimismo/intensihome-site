@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>INTENSIHOME — Atenção Domiciliar | Home Care no Rio de Janeiro</title>
+  <meta name="description" content="INTENSIHOME: empresa de atenção domiciliar (home care) com mais de 30 anos de experiência do grupo, atendendo 50 cidades em 3 estados. Assistência domiciliar de baixa, média e alta complexidade, pediátrica e adulta, com médicos 24h.">
+  <link rel="icon" type="image/png" href="assets/images/intensihome-logo-icon_662b622c.png">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/index.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    section[id] { scroll-margin-top: 96px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    #main-header.header-scrolled {
+      background-color: rgba(255,255,255,0.92);
+      box-shadow: 0 2px 20px rgba(20,66,77,0.08);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+    }
+  </style>
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="INTENSIHOME — Atenção Domiciliar | Home Care no Rio de Janeiro">
+  <meta property="og:description" content="INTENSIHOME: empresa de atenção domiciliar (home care) com mais de 30 anos de experiência do grupo, atendendo 50 cidades em 3 estados. Assistência domiciliar de baixa, média e alta complexidade, pediátrica e adulta, com médicos 24h.">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalOrganization",
+    "name": "INTENSIHOME — Atenção Domiciliar",
+    "alternateName": "INTENSIHOME Home Care",
+    "description": "Empresa de atenção domiciliar (home care) integrante de grupo médico com mais de 30 anos de experiência, atendendo 50 cidades em 3 estados.",
+    "url": "https://intensihome-pqoqfenf.manus.space/",
+    "logo": "assets/images/intensihome-logo-icon_662b622c.png",
+    "telephone": "+55-24-99891-3939",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Três Rios",
+      "addressRegion": "RJ",
+      "addressCountry": "BR"
+    },
+    "areaServed": [
+      "Rio de Janeiro",
+      "Três Rios",
+      "Região Metropolitana do Rio de Janeiro",
+      "Juiz de Fora",
+      "Minas Gerais",
+      "São Paulo"
+    ],
+    "medicalSpecialty": [
+      "HomeCare",
+      "PediatricCare",
+      "AdultCare",
+      "Nursing"
+    ]
+  }
+  </script>
+</head>
+<body class="bg-background font-sans text-foreground antialiased">
+  <div id="root">
+    <div class="min-h-screen bg-background">
+      
+      <!-- Header -->
+      <header class="fixed inset-x-0 top-0 z-40 bg-gradient-to-b from-black/35 to-transparent transition-all duration-300" id="main-header">
+        <div class="container flex h-20 items-center justify-between gap-6 py-3">
+          <!-- Logo -->
+          <a class="flex shrink-0 items-center transition-opacity hover:opacity-95" href="#inicio" aria-label="INTENSIHOME — Início">
+            <span class="inline-flex items-center gap-3">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/95 p-1 shadow-[0_4px_14px_rgba(0,0,0,0.25)]">
+                <img class="h-10 w-10 object-contain" src="assets/images/intensihome-logo-icon_662b622c.png" alt="Logotipo INTENSIHOME">
+              </span>
+              <span class="flex flex-col leading-none">
+                <span id="brand-wordmark" class="font-display font-bold uppercase tracking-[0.08em] text-xl md:text-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.45)]">
+                  <span id="brand-intensi" class="text-white">Intensi</span><span id="brand-home" class="text-sage">home</span>
+                </span>
+                <span class="mt-1 text-[0.58rem] font-semibold uppercase tracking-[0.32em] text-white/70" id="brand-subtitle">Atenção Domiciliar</span>
+              </span>
+            </span>
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="hidden shrink-0 items-center gap-6 lg:flex" aria-label="Navegação Principal">
+            <a class="nav-link whitespace-nowrap text-sm font-medium text-white/90 transition-colors duration-200 hover:text-white" href="#quem-somos">Quem Somos</a>
+            <a class="nav-link whitespace-nowrap text-sm font-medium text-white/90 transition-colors duration-200 hover:text-white" href="#atuacao">Atuação</a>
+            <a class="nav-link whitespace-nowrap text-sm font-medium text-white/90 transition-colors duration-200 hover:text-white" href="#modelo">Modelo Assistencial</a>
+            <a class="nav-link whitespace-nowrap text-sm font-medium text-white/90 transition-colors duration-200 hover:text-white" href="#diferenciais">Diferenciais</a>
+            <a class="nav-link whitespace-nowrap text-sm font-medium text-white/90 transition-colors duration-200 hover:text-white" href="#operadoras">Operadoras</a>
+            <a class="nav-link whitespace-nowrap text-sm font-medium text-white/90 transition-colors duration-200 hover:text-white" href="#contato">Contato</a>
+            <a class="btn-press inline-flex whitespace-nowrap items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-semibold text-white shadow-[0_4px_16px_rgba(232,98,44,0.35)] transition-all duration-200 hover:brightness-110" href="https://wa.me/5524998913939?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20aten%C3%A7%C3%A3o%20domiciliar%20da%20INTENSIHOME." target="_blank" rel="noopener noreferrer">
+              <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.594 4.466 1.72 6.412L3.2 28.8l6.564-1.686a12.74 12.74 0 0 0 6.236 1.622h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.634-3.75-9.052A12.72 12.72 0 0 0 16.004 3.2zm0 23.376h-.004a10.6 10.6 0 0 1-5.404-1.48l-.388-.23-3.896 1 1.04-3.796-.254-.39a10.61 10.61 0 0 1-1.628-5.68c0-5.868 4.776-10.642 10.648-10.642 2.844 0 5.516 1.108 7.526 3.12a10.58 10.58 0 0 1 3.114 7.53c-.002 5.868-4.778 10.568-10.754 10.568zm5.834-7.962c-.32-.16-1.892-.934-2.186-1.04-.292-.108-.506-.16-.718.16-.212.32-.824 1.04-1.01 1.252-.186.214-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.188.212-.32.32-.534.106-.214.052-.4-.028-.56-.08-.16-.718-1.732-.984-2.372-.26-.622-.522-.538-.718-.548-.186-.008-.4-.01-.612-.01-.214 0-.56.08-.852.4-.294.32-1.118 1.092-1.118 2.664 0 1.572 1.144 3.09 1.304 3.304.16.212 2.252 3.44 5.456 4.824.762.33 1.358.526 1.822.674.766.244 1.462.21 2.012.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.522-.08-.132-.292-.212-.612-.372z"></path>
+              </svg>
+              Fale Conosco
+            </a>
+          </nav>
+
+          <!-- Mobile Toggle Button -->
+          <button class="text-white lg:hidden focus:outline-none focus:ring-2 focus:ring-sage rounded-lg p-1" id="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg class="lucide lucide-menu h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Container -->
+        <div class="fixed inset-0 top-20 z-30 hidden bg-[#0b1f1c] px-6 py-8 backdrop-blur-lg lg:hidden" id="mobile-menu">
+          <nav class="flex flex-col gap-6" aria-label="Navegação Mobile">
+            <a class="nav-link text-lg font-medium text-white hover:text-sage transition-colors" href="#quem-somos">Quem Somos</a>
+            <a class="nav-link text-lg font-medium text-white hover:text-sage transition-colors" href="#atuacao">Atuação</a>
+            <a class="nav-link text-lg font-medium text-white hover:text-sage transition-colors" href="#modelo">Modelo Assistencial</a>
+            <a class="nav-link text-lg font-medium text-white hover:text-sage transition-colors" href="#diferenciais">Diferenciais</a>
+            <a class="nav-link text-lg font-medium text-white hover:text-sage transition-colors" href="#operadoras">Operadoras</a>
+            <a class="nav-link text-lg font-medium text-white hover:text-sage transition-colors" href="#contato">Contato</a>
+            <a class="btn-press inline-flex w-fit whitespace-nowrap items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-semibold text-white shadow-md" href="https://wa.me/5524998913939?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20aten%C3%A7%C3%A3o%20domiciliar%20da%20INTENSIHOME." target="_blank" rel="noopener noreferrer">
+              Fale Conosco
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- Section: Inicio (Hero) -->
+        <section class="relative min-h-[92vh] overflow-hidden" id="inicio">
+          <img class="absolute inset-0 h-full w-full object-cover" src="assets/images/hero-homecare_918aec9c.png" alt="Enfermeira da INTENSIHOME cuidando de paciente idosa em casa">
+          <div class="absolute inset-0 bg-gradient-to-r from-petrol/92 via-petrol/70 to-petrol/20"></div>
+          <div class="container relative flex min-h-[92vh] flex-col justify-center pb-24 pt-32">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-sage backdrop-blur-sm">
+                <svg class="lucide lucide-heart-pulse h-3.5 w-3.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                  <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path>
+                </svg>
+                Atenção Domiciliar — Home Care
+              </span>
+              <h1 class="mt-6 font-display text-4xl font-bold leading-[1.12] text-white md:text-6xl">
+                Mais cuidado para o paciente. <span class="text-sage">Menos custos para a operadora.</span>
+              </h1>
+              <p class="mt-6 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
+                Somos uma empresa de Home Care integrante de um grupo de serviços médicos com mais de 30 anos de experiência, focada em assistência domiciliar com qualidade, segurança do paciente e eficiência operacional.
+              </p>
+              <div class="mt-9 flex flex-wrap items-center gap-4">
+                <a class="btn-press inline-flex items-center gap-2.5 rounded-full bg-ember px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_rgba(232,98,44,0.4)] transition-all duration-200 hover:brightness-110" href="https://wa.me/5524998913939?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20aten%C3%A7%C3%A3o%20domiciliar%20da%20INTENSIHOME." target="_blank" rel="noopener noreferrer">
+                  <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.594 4.466 1.72 6.412L3.2 28.8l6.564-1.686a12.74 12.74 0 0 0 6.236 1.622h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.634-3.75-9.052A12.72 12.72 0 0 0 16.004 3.2zm0 23.376h-.004a10.6 10.6 0 0 1-5.404-1.48l-.388-.23-3.896 1 1.04-3.796-.254-.39a10.61 10.61 0 0 1-1.628-5.68c0-5.868 4.776-10.642 10.648-10.642 2.844 0 5.516 1.108 7.526 3.12a10.58 10.58 0 0 1 3.114 7.53c-.002 5.868-4.778 10.568-10.754 10.568zm5.834-7.962c-.32-.16-1.892-.934-2.186-1.04-.292-.108-.506-.16-.718.16-.212.32-.824 1.04-1.01 1.252-.186.214-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.188.212-.32.32-.534.106-.214.052-.4-.028-.56-.08-.16-.718-1.732-.984-2.372-.26-.622-.522-.538-.718-.548-.186-.008-.4-.01-.612-.01-.214 0-.56.08-.852.4-.294.32-1.118 1.092-1.118 2.664 0 1.572 1.144 3.09 1.304 3.304.16.212 2.252 3.44 5.456 4.824.762.33 1.358.526 1.822.674.766.244 1.462.21 2.012.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.522-.08-.132-.292-.212-.612-.372z"></path>
+                  </svg>
+                  Falar com o Comercial
+                </a>
+                <a class="btn-press inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:bg-white/20" href="#modelo">
+                  Conheça o modelo assistencial
+                </a>
+              </div>
+              <div class="mt-12 inline-flex max-w-md items-center gap-5 rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur-md">
+                <div class="relative flex h-14 w-24 shrink-0 items-center overflow-hidden rounded-xl bg-petrol/60">
+                  <svg class="h-8 w-full" fill="none" preserveAspectRatio="none" viewBox="0 0 600 60" aria-hidden="true">
+                    <path class="ecg-animate" d="M0 30 H180 L200 30 L212 12 L226 48 L240 6 L254 52 L266 30 L290 30 H600" stroke="var(--ember)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-display text-sm font-semibold text-white">Central de monitoramento 0800 — 24h</p>
+                  <p class="mt-1 text-xs leading-relaxed text-white/70">Enfermagem dedicada acompanhando cada paciente em tempo real, com implantação em até 24h–72h.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute bottom-0 left-0 right-0">
+            <svg class="h-10 w-full" fill="none" preserveAspectRatio="none" viewBox="0 0 600 60" aria-hidden="true">
+              <path class="ecg-animate" d="M0 30 H180 L200 30 L212 12 L226 48 L240 6 L254 52 L266 30 L290 30 H600" stroke="rgba(169,201,154,0.6)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+            </svg>
+          </div>
+        </section>
+
+        <!-- Section: Key Metrics -->
+        <section class="bg-petrol py-12">
+          <div class="container grid grid-cols-2 gap-8 md:grid-cols-4">
+            <div class="text-center">
+              <span class="font-display text-4xl font-bold text-sage md:text-5xl" data-counter="30" data-prefix="+">+0</span>
+              <p class="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-white/65 md:text-sm">anos de experiência do grupo</p>
+            </div>
+            <div class="text-center">
+              <span class="font-display text-4xl font-bold text-sage md:text-5xl" data-counter="10" data-prefix="+">+0</span>
+              <p class="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-white/65 md:text-sm">anos de home care</p>
+            </div>
+            <div class="text-center">
+              <span class="font-display text-4xl font-bold text-sage md:text-5xl" data-counter="5" data-prefix="+">+0</span>
+              <p class="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-white/65 md:text-sm">estados atendidos</p>
+            </div>
+            <div class="text-center">
+              <span class="font-display text-4xl font-bold text-sage md:text-5xl" data-counter="60" data-prefix="+">+0</span>
+              <p class="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-white/65 md:text-sm">cidades em atendimento</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Quem Somos -->
+        <section class="py-24" id="quem-somos">
+          <div class="container grid items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
+            <div class="reveal">
+              <span class="section-label">Quem Somos</span>
+              <h2 class="mt-4 font-display text-3xl font-bold leading-tight text-graphite md:text-4xl">
+                Excelência assistencial, <span class="text-brand">ética e compromisso</span> com o paciente
+              </h2>
+              <p class="mt-6 leading-relaxed text-muted-foreground">
+                O grupo iniciou suas atividades através do seu atual presidente, o médico cardiologista <strong class="text-graphite">Dr. Antônio Chimelli</strong>, com o propósito de oferecer serviços médicos pautados pela excelência assistencial, ética profissional e compromisso com o cuidado ao paciente.
+              </p>
+              <p class="mt-4 leading-relaxed text-muted-foreground">
+                Ao longo dessa trajetória, o grupo expandiu suas operações de forma estruturada, consolidando processos, protocolos assistenciais e uma atuação sólida em diferentes níveis de complexidade, incluindo a assistência domiciliar.
+              </p>
+              <div class="mt-8 grid items-stretch gap-4 sm:grid-cols-3">
+                <div class="rounded-2xl border border-border bg-card p-5 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(20,66,77,0.12)]">
+                  <svg class="lucide lucide-target h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <circle cx="12" cy="12" r="6"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                  <h3 class="mt-3 font-display text-sm font-semibold uppercase tracking-wide text-graphite">Missão</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">Levar assistência domiciliar com qualidade, segurança e eficiência a cada paciente.</p>
+                </div>
+                <div class="rounded-2xl border border-border bg-card p-5 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(20,66,77,0.12)]">
+                  <svg class="lucide lucide-chart-line h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                    <path d="m19 9-5 5-4-4-3 3"></path>
+                  </svg>
+                  <h3 class="mt-3 font-display text-sm font-semibold uppercase tracking-wide text-graphite">Visão</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">Ser referência em home care no Rio de Janeiro e demais Estados limítrofes.</p>
+                </div>
+                <div class="rounded-2xl border border-border bg-card p-5 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(20,66,77,0.12)]">
+                  <svg class="lucide lucide-hand-heart h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"></path>
+                    <path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"></path>
+                    <path d="m2 15 6 6"></path>
+                    <path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"></path>
+                  </svg>
+                  <h3 class="mt-3 font-display text-sm font-semibold uppercase tracking-wide text-graphite">Valores</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">Excelência assistencial, ética profissional e compromisso com o cuidado.</p>
+                </div>
+              </div>
+            </div>
+            <div class="reveal relative" style="transition-delay: 120ms;">
+              <div class="overflow-hidden rounded-[2rem] shadow-[0_24px_60px_rgba(20,66,77,0.18)]">
+                <img class="h-full w-full object-cover" src="assets/images/equipe-multidisciplinar_55a92583.png" alt="Equipe multiprofissional da INTENSIHOME">
+              </div>
+              <div class="absolute -bottom-6 -left-4 max-w-[240px] rounded-2xl bg-brand p-5 text-white shadow-[0_16px_40px_rgba(31,112,96,0.4)] md:-left-8">
+                <svg class="lucide lucide-stethoscope h-6 w-6 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M11 2v2"></path>
+                  <path d="M5 2v2"></path>
+                  <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path>
+                  <path d="M8 15a6 6 0 0 0 12 0v-3"></path>
+                  <circle cx="20" cy="10" r="2"></circle>
+                </svg>
+                <p class="mt-2 font-display text-sm font-semibold leading-snug">Grupo médico com mais de 30 anos de trajetória</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Área de Atuação -->
+        <section class="bg-secondary/60 py-24" id="atuacao">
+          <div class="container grid items-center gap-14 lg:grid-cols-[1fr_1.05fr]">
+            <div class="reveal relative order-2 lg:order-1">
+              <div class="overflow-hidden rounded-[2rem] shadow-[0_24px_60px_rgba(20,66,77,0.18)]">
+                <img class="h-full w-full object-cover" src="assets/images/ambulancia-frota_c42b6491.png" alt="Estrutura logística da INTENSIHOME com ambulância">
+              </div>
+              <div class="absolute -top-5 right-4 flex items-center gap-3 rounded-full bg-white px-5 py-3 shadow-[0_10px_30px_rgba(20,66,77,0.15)]">
+                <svg class="lucide lucide-map-pin h-5 w-5 text-ember" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="font-display text-sm font-semibold text-graphite">Três Rios – RJ · "Esquina do Brasil"</span>
+              </div>
+            </div>
+            <div class="reveal order-1 lg:order-2">
+              <span class="section-label">Área de Atuação</span>
+              <h2 class="mt-4 font-display text-3xl font-bold leading-tight text-graphite md:text-4xl">
+                Cobertura em todo o Estado do Rio de Janeiro <span class="text-brand">e Estados limítrofes.</span>
+              </h2>
+              <p class="mt-6 leading-relaxed text-muted-foreground">
+                Com a sede da matriz localizada na cidade de Três Rios – RJ, maior entroncamento rodoviário do Brasil, conhecida como <strong class="text-graphite">"Esquina do Brasil"</strong>, atuamos com capacidade operacional para atendimento em todo o Estado do Rio de Janeiro, além dos Estados limítrofes.
+              </p>
+              <p class="mt-4 leading-relaxed text-muted-foreground">
+                Nossa estrutura logística permite atuação na capital, região metropolitana e interior, garantindo a continuidade do cuidado e um atendimento integral.
+              </p>
+              <div class="mt-8 flex items-stretch gap-4">
+                <div class="flex flex-1 flex-col items-center justify-center rounded-2xl border-2 border-brand/15 bg-white p-6 text-center">
+                  <span class="font-display text-4xl font-bold text-brand" data-counter="60">0</span>
+                  <p class="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">cidades</p>
+                </div>
+                <div class="flex flex-1 flex-col items-center justify-center rounded-2xl border-2 border-brand/15 bg-white p-6 text-center">
+                  <span class="font-display text-4xl font-bold text-brand" data-counter="5">0</span>
+                  <p class="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">estados</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Modelo Assistencial -->
+        <section class="relative overflow-hidden py-24" id="modelo">
+          <div class="container">
+            <div class="reveal max-w-2xl">
+              <span class="section-label">Modelo Assistencial</span>
+              <h2 class="mt-4 font-display text-3xl font-bold leading-tight text-graphite md:text-4xl">
+                Um cuidado estruturado, <span class="text-brand">do primeiro dia à alta</span>
+              </h2>
+              <p class="mt-5 leading-relaxed text-muted-foreground">
+                Cada paciente recebe um plano terapêutico individualizado, conduzido por equipe multiprofissional e acompanhado por indicadores e rounds clínicos periódicos.
+              </p>
+            </div>
+            <div class="relative mt-16">
+              <div class="absolute left-6 top-0 hidden h-full w-px bg-gradient-to-b from-brand/30 via-brand/15 to-transparent lg:block"></div>
+              <div class="grid items-stretch gap-x-12 gap-y-10 lg:grid-cols-2 lg:pl-20">
+                <div class="reveal group relative flex gap-5 border-b border-border/70 pb-8 last:border-0" style="transition-delay: 0ms;">
+                  <div class="relative shrink-0">
+                    <div class="flex h-13 w-13 items-center justify-center rounded-2xl bg-brand/10 text-brand transition-colors duration-200 group-hover:bg-brand group-hover:text-white">
+                      <svg class="lucide lucide-clipboard-check h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect>
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                        <path d="m9 14 2 2 4-4"></path>
+                      </svg>
+                    </div>
+                    <span class="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-petrol font-display text-[0.65rem] font-bold text-sage">01</span>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-semibold text-graphite">Análise de Elegibilidade</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Avaliação clínica criteriosa para elegibilidade assistencial conforme as tabelas de referência.</p>
+                  </div>
+                </div>
+                <div class="reveal group relative flex gap-5 border-b border-border/70 pb-8 last:border-0" style="transition-delay: 80ms;">
+                  <div class="relative shrink-0">
+                    <div class="flex h-13 w-13 items-center justify-center rounded-2xl bg-brand/10 text-brand transition-colors duration-200 group-hover:bg-brand group-hover:text-white">
+                      <svg class="lucide lucide-gauge h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="m12 14 4-4"></path>
+                        <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
+                      </svg>
+                    </div>
+                    <span class="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-petrol font-display text-[0.65rem] font-bold text-sage">02</span>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-semibold text-graphite">Todas as complexidades</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Assistência personalizada conforme a complexidade: baixa, média e alta.</p>
+                  </div>
+                </div>
+                <div class="reveal group relative flex gap-5 border-b border-border/70 pb-8 last:border-0" style="transition-delay: 0ms;">
+                  <div class="relative shrink-0">
+                    <div class="flex h-13 w-13 items-center justify-center rounded-2xl bg-brand/10 text-brand transition-colors duration-200 group-hover:bg-brand group-hover:text-white">
+                      <svg class="lucide lucide-baby h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 12h.01"></path>
+                        <path d="M15 12h.01"></path>
+                        <path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"></path>
+                        <path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"></path>
+                      </svg>
+                    </div>
+                    <span class="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-petrol font-display text-[0.65rem] font-bold text-sage">03</span>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-semibold text-graphite">Pediátrico e adulto</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Atendimento integral para pacientes pediátricos e adultos.</p>
+                  </div>
+                </div>
+                <div class="reveal group relative flex gap-5 border-b border-border/70 pb-8 last:border-0" style="transition-delay: 80ms;">
+                  <div class="relative shrink-0">
+                    <div class="flex h-13 w-13 items-center justify-center rounded-2xl bg-brand/10 text-brand transition-colors duration-200 group-hover:bg-brand group-hover:text-white">
+                      <svg class="lucide lucide-users h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                      </svg>
+                    </div>
+                    <span class="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-petrol font-display text-[0.65rem] font-bold text-sage">04</span>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-semibold text-graphite">Cuidado multiprofissional</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Equipe multiprofissional integrada atuando de forma coordenada.</p>
+                  </div>
+                </div>
+                <div class="reveal group relative flex gap-5 border-b border-border/70 pb-8 last:border-0" style="transition-delay: 0ms;">
+                  <div class="relative shrink-0">
+                    <div class="flex h-13 w-13 items-center justify-center rounded-2xl bg-brand/10 text-brand transition-colors duration-200 group-hover:bg-brand group-hover:text-white">
+                      <svg class="lucide lucide-target h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="6"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                      </svg>
+                    </div>
+                    <span class="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-petrol font-display text-[0.65rem] font-bold text-sage">05</span>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-semibold text-graphite">Plano terapêutico individualizado</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Plano com metas assistenciais definidas para cada paciente.</p>
+                  </div>
+                </div>
+                <div class="reveal group relative flex gap-5 border-b border-border/70 pb-8 last:border-0" style="transition-delay: 80ms;">
+                  <div class="relative shrink-0">
+                    <div class="flex h-13 w-13 items-center justify-center rounded-2xl bg-brand/10 text-brand transition-colors duration-200 group-hover:bg-brand group-hover:text-white">
+                      <svg class="lucide lucide-activity h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path>
+                      </svg>
+                    </div>
+                    <span class="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-petrol font-display text-[0.65rem] font-bold text-sage">06</span>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-semibold text-graphite">Rounds clínicos mensais</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Com participação da equipe de coordenação multidisciplinar e a operadora.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Diferenciais -->
+        <section class="relative bg-petrol py-24 text-white" id="diferenciais">
+          <div class="container">
+            <div class="reveal max-w-2xl">
+              <span class="section-label !text-sage">Diferenciais</span>
+              <h2 class="mt-4 font-display text-3xl font-bold leading-tight md:text-4xl">
+                Estrutura hospitalar, <span class="text-sage">dentro de casa!</span>
+              </h2>
+              <p class="mt-5 leading-relaxed text-white/75">
+                A operação da INTENSIHOME combina recursos assistenciais completos com uma gestão administrativa transparente e orientada a indicadores.
+              </p>
+            </div>
+            <div class="mt-14 grid gap-10 lg:grid-cols-2">
+              <div class="reveal">
+                <h3 class="font-display text-sm font-semibold uppercase tracking-[0.2em] text-sage">Diferenciais Operacionais</h3>
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-sofa h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path>
+                      <path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"></path>
+                      <path d="M4 18v2"></path>
+                      <path d="M20 18v2"></path>
+                      <path d="M12 4v9"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Equipamentos e mobiliários</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-ambulance h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M10 10H6"></path>
+                      <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
+                      <path d="M19 18h2a1 1 0 0 0 1-1v-3.28a1 1 0 0 0-.684-.948l-1.923-.641a1 1 0 0 1-.578-.502l-1.539-3.076A1 1 0 0 0 16.382 8H14"></path>
+                      <path d="M8 8v4"></path>
+                      <path d="M9 18h6"></path>
+                      <circle cx="17" cy="18" r="2"></circle>
+                      <circle cx="7" cy="18" r="2"></circle>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Ambulância básica e avançada</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-flask-conical h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"></path>
+                      <path d="M8.5 2h7"></path>
+                      <path d="M7 16h10"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Exames domiciliares</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-battery-charging h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"></path>
+                      <path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1"></path>
+                      <path d="m11 7-3 5h4l-3 5"></path>
+                      <line x1="22" x2="22" y1="11" y2="13"></line>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Frota de veículos elétricos</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-pill h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path>
+                      <path d="m8.5 8.5 7 7"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Farmácia 24h</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-stethoscope h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11 2v2"></path>
+                      <path d="M5 2v2"></path>
+                      <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path>
+                      <path d="M8 15a6 6 0 0 0 12 0v-3"></path>
+                      <circle cx="20" cy="10" r="2"></circle>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Médicos 24h</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="reveal" style="transition-delay: 120ms;">
+                <h3 class="font-display text-sm font-semibold uppercase tracking-[0.2em] text-sage">Diferenciais Administrativos</h3>
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-headset h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path>
+                      <path d="M21 16v2a4 4 0 0 1-4 4h-5"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Central de monitoramento 0800 com Enfermagem 24h</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-scale h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
+                      <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
+                      <path d="M7 21h10"></path>
+                      <path d="M12 3v18"></path>
+                      <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Suporte jurídico especializado em saúde</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-zap h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Implementações em 24–72h</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-chart-line h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                      <path d="m19 9-5 5-4-4-3 3"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Indicadores mensais</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-megaphone h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="m3 11 18-5v12L3 14v-3z"></path>
+                      <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Ouvidoria ativa</span>
+                  </div>
+                  <div class="flex min-h-[64px] items-center gap-3.5 rounded-xl border border-white/12 bg-white/[0.06] px-4.5 py-4 backdrop-blur-sm transition-all duration-200 hover:border-sage/40 hover:bg-white/[0.1]">
+                    <svg class="lucide lucide-graduation-cap h-5 w-5 shrink-0 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+                      <path d="M22 10v6"></path>
+                      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                    </svg>
+                    <span class="text-sm font-medium text-white/90">Educação continuada em tempo real</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Operadoras -->
+        <section class="py-24" id="operadoras">
+          <div class="container">
+            <div class="grid items-start gap-14 lg:grid-cols-[1fr_1.3fr]">
+              <div class="reveal lg:sticky lg:top-28">
+                <span class="section-label">Para Operadoras</span>
+                <h2 class="mt-4 font-display text-3xl font-bold leading-tight text-graphite md:text-4xl">
+                  Benefícios diretos para <span class="text-brand">operadoras de saúde</span>
+                </h2>
+                <p class="mt-5 leading-relaxed text-muted-foreground">
+                  A INTENSIHOME é parceira estratégica das operadoras: reduz custos, melhora indicadores e eleva a satisfação do beneficiário.
+                </p>
+                <div class="mt-6 flex items-center gap-4 rounded-2xl border-l-4 border-ember bg-ember/[0.07] p-5">
+                  <svg class="lucide lucide-zap h-7 w-7 shrink-0 text-ember" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+                  </svg>
+                  <p class="text-sm leading-snug text-graphite">
+                    <strong class="font-display">Implantação em 24–72h</strong> após a autorização, com transparência e rastreabilidade em tempo real desde a autorização.
+                  </p>
+                </div>
+                <div class="mt-8 overflow-hidden rounded-[1.75rem] shadow-[0_20px_50px_rgba(20,66,77,0.16)]">
+                  <img class="h-56 w-full object-cover lg:h-64" src="assets/images/atendimento-domiciliar_ec6a97a5.png" alt="Atendimento de internação domiciliar da INTENSIHOME">
+                </div>
+              </div>
+
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div class="reveal rounded-2xl border border-border bg-card p-6 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:border-brand/30 hover:shadow-[0_12px_32px_rgba(31,112,96,0.13)]" style="transition-delay: 0ms;">
+                  <svg class="lucide lucide-trending-down h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline>
+                    <polyline points="16 17 22 17 22 11"></polyline>
+                  </svg>
+                  <h3 class="mt-4 font-display text-base font-semibold text-graphite">Redução de custos hospitalares</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Desospitalização segura que reduz diárias e custos de internação prolongada.</p>
+                </div>
+
+                <div class="reveal rounded-2xl border border-border bg-card p-6 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:border-brand/30 hover:shadow-[0_12px_32px_rgba(31,112,96,0.13)]" style="transition-delay: 70ms;">
+                  <svg class="lucide lucide-shield-check h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                  <h3 class="mt-4 font-display text-base font-semibold text-graphite">Segurança jurídica</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Suporte jurídico especializado em saúde para respaldo completo.</p>
+                </div>
+
+                <div class="reveal rounded-2xl border border-border bg-card p-6 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:border-brand/30 hover:shadow-[0_12px_32px_rgba(31,112,96,0.13)]" style="transition-delay: 0ms;">
+                  <svg class="lucide lucide-activity h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path>
+                  </svg>
+                  <h3 class="mt-4 font-display text-base font-semibold text-graphite">Transparência e rastreabilidade</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Acompanhamento multiprofissional de toda a operação assistencial.</p>
+                </div>
+
+                <div class="reveal rounded-2xl border border-border bg-card p-6 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:border-brand/30 hover:shadow-[0_12px_32px_rgba(31,112,96,0.13)]" style="transition-delay: 70ms;">
+                  <svg class="lucide lucide-gauge h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="m12 14 4-4"></path>
+                    <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
+                  </svg>
+                  <h3 class="mt-4 font-display text-base font-semibold text-graphite">Controle da sinistralidade</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Gestão ativa do índice de sinistralidade da carteira.</p>
+                </div>
+
+                <div class="reveal rounded-2xl border border-border bg-card p-6 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:border-brand/30 hover:shadow-[0_12px_32px_rgba(31,112,96,0.13)]" style="transition-delay: 0ms;">
+                  <svg class="lucide lucide-landmark h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="3" x2="21" y1="22" y2="22"></line>
+                    <line x1="6" x2="6" y1="18" y2="11"></line>
+                    <line x1="10" x2="10" y1="18" y2="11"></line>
+                    <line x1="14" x2="14" y1="18" y2="11"></line>
+                    <line x1="18" x2="18" y1="18" y2="11"></line>
+                    <polygon points="12 2 20 7 4 7"></polygon>
+                  </svg>
+                  <h3 class="mt-4 font-display text-base font-semibold text-graphite">Otimização da rede hospitalar</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Liberação de leitos e melhor uso da rede credenciada.</p>
+                </div>
+
+                <div class="reveal rounded-2xl border border-border bg-card p-6 shadow-[0_2px_12px_rgba(20,66,77,0.05)] transition-all duration-200 hover:-translate-y-1 hover:border-brand/30 hover:shadow-[0_12px_32px_rgba(31,112,96,0.13)]" style="transition-delay: 70ms;">
+                  <svg class="lucide lucide-hand-heart h-6 w-6 text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"></path>
+                    <path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"></path>
+                    <path d="m2 15 6 6"></path>
+                    <path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"></path>
+                  </svg>
+                  <h3 class="mt-4 font-display text-base font-semibold text-graphite">Satisfação do beneficiário</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Cuidado humanizado no conforto do lar, elevando a experiência do paciente.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Contato CTA -->
+        <section class="bg-secondary/60 py-24" id="contato">
+          <div class="container">
+            <div class="reveal relative overflow-hidden rounded-[2.5rem] bg-brand px-8 py-16 text-center text-white shadow-[0_30px_70px_rgba(31,112,96,0.35)] md:px-16">
+              <svg class="absolute left-0 top-8 h-10 w-full" fill="none" preserveAspectRatio="none" viewBox="0 0 600 60" aria-hidden="true">
+                <path d="M0 30 H180 L200 30 L212 12 L226 48 L240 6 L254 52 L266 30 L290 30 H600" stroke="rgba(255,255,255,0.18)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+              </svg>
+              <img class="pointer-events-none absolute -bottom-16 -right-12 h-64 w-64 object-contain opacity-[0.08] brightness-[3]" src="assets/images/intensihome-logo-icon_662b622c.png" alt="" aria-hidden="true">
+              <span class="relative inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-white">Comercial &amp; Captação</span>
+              <h2 class="relative mx-auto mt-6 max-w-2xl font-display text-3xl font-bold leading-tight md:text-4xl">
+                Implantação em até 72h. Monitoramento 24h. Vamos conversar?
+              </h2>
+              <p class="relative mx-auto mt-5 max-w-xl leading-relaxed text-white/85">
+                Fale diretamente com a nossa comercial, <strong>Débora Martins</strong>, e descubra como a INTENSIHOME pode atender sua operadora ou sua família.
+              </p>
+              <div class="relative mt-9 flex flex-wrap items-center justify-center gap-4">
+                <a class="btn-press inline-flex items-center gap-2.5 rounded-full bg-ember px-8 py-4 text-sm font-semibold text-white shadow-[0_10px_30px_rgba(232,98,44,0.45)] transition-all duration-200 hover:brightness-110" href="https://wa.me/5524998913939?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20aten%C3%A7%C3%A3o%20domiciliar%20da%20INTENSIHOME." target="_blank" rel="noopener noreferrer">
+                  <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.594 4.466 1.72 6.412L3.2 28.8l6.564-1.686a12.74 12.74 0 0 0 6.236 1.622h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.634-3.75-9.052A12.72 12.72 0 0 0 16.004 3.2zm0 23.376h-.004a10.6 10.6 0 0 1-5.404-1.48l-.388-.23-3.896 1 1.04-3.796-.254-.39a10.61 10.61 0 0 1-1.628-5.68c0-5.868 4.776-10.642 10.648-10.642 2.844 0 5.516 1.108 7.526 3.12a10.58 10.58 0 0 1 3.114 7.53c-.002 5.868-4.778 10.568-10.754 10.568zm5.834-7.962c-.32-.16-1.892-.934-2.186-1.04-.292-.108-.506-.16-.718.16-.212.32-.824 1.04-1.01 1.252-.186.214-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.188.212-.32.32-.534.106-.214.052-.4-.028-.56-.08-.16-.718-1.732-.984-2.372-.26-.622-.522-.538-.718-.548-.186-.008-.4-.01-.612-.01-.214 0-.56.08-.852.4-.294.32-1.118 1.092-1.118 2.664 0 1.572 1.144 3.09 1.304 3.304.16.212 2.252 3.44 5.456 4.824.762.33 1.358.526 1.822.674.766.244 1.462.21 2.012.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.522-.08-.132-.292-.212-.612-.372z"></path>
+                  </svg>
+                  WhatsApp: (24) 99891-3939
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="relative bg-petrol text-white">
+        <svg class="h-8 w-full" fill="none" preserveAspectRatio="none" viewBox="0 0 600 60" aria-hidden="true">
+          <path d="M0 30 H180 L200 30 L212 12 L226 48 L240 6 L254 52 L266 30 L290 30 H600" stroke="rgba(255,255,255,0.25)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+        </svg>
+        <div class="container grid gap-10 py-14 md:grid-cols-3">
+          <div>
+            <span class="inline-flex items-center gap-3">
+              <img class="h-11 w-11 rounded-xl bg-white/95 object-contain p-1" src="assets/images/intensihome-logo-icon_662b622c.png" alt="Logotipo INTENSIHOME">
+              <span class="font-display font-bold uppercase tracking-[0.08em] text-xl">
+                <span class="text-white">Intensi</span><span class="text-sage">home</span>
+              </span>
+            </span>
+            <p class="mt-4 max-w-xs text-sm leading-relaxed text-white/70">
+              Empresa de atenção domiciliar integrante de um grupo de serviços médicos com mais de 30 anos de experiência. Qualidade, segurança do paciente e eficiência operacional.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="font-display text-sm font-semibold uppercase tracking-[0.18em] text-sage">Navegação</h4>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/75">
+              <li><a class="transition-colors hover:text-white" href="#quem-somos">Quem Somos</a></li>
+              <li><a class="transition-colors hover:text-white" href="#atuacao">Atuação</a></li>
+              <li><a class="transition-colors hover:text-white" href="#modelo">Modelo Assistencial</a></li>
+              <li><a class="transition-colors hover:text-white" href="#diferenciais">Diferenciais</a></li>
+              <li><a class="transition-colors hover:text-white" href="#operadoras">Operadoras</a></li>
+              <li><a class="transition-colors hover:text-white" href="#contato">Contato</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-display text-sm font-semibold uppercase tracking-[0.18em] text-sage">Comercial &amp; Captação</h4>
+            <p class="mt-4 text-sm font-semibold text-white">Débora Martins</p>
+            <a class="mt-2 inline-flex items-center gap-2 text-sm text-white/80 transition-colors hover:text-white" href="https://wa.me/5524998913939?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20aten%C3%A7%C3%A3o%20domiciliar%20da%20INTENSIHOME." target="_blank" rel="noopener noreferrer">
+              <svg class="lucide lucide-phone h-4 w-4 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              (24) 99891-3939
+            </a>
+            <a class="mt-2 flex items-center gap-2 text-sm text-white/80 transition-colors hover:text-white" href="mailto:comercial@intensihome.com.br">
+              <svg class="lucide lucide-mail h-4 w-4 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              comercial@intensihome.com.br
+            </a>
+            <a class="mt-2 flex items-center gap-2 text-sm text-white/80 transition-colors hover:text-white" href="mailto:atendimento@intensihome.com.br">
+              <svg class="lucide lucide-mail h-4 w-4 text-sage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              atendimento@intensihome.com.br
+            </a>
+            <p class="mt-5 text-sm leading-relaxed text-white/70">
+              Matriz: Três Rios – RJ<br>
+              "Esquina do Brasil" — maior entroncamento rodoviário do país
+            </p>
+          </div>
+        </div>
+
+        <div class="border-t border-white/10 py-5">
+          <p class="container text-center text-xs text-white/50">
+            © 2026 INTENSIHOME — Atenção Domiciliar. Todos os direitos reservados.
+          </p>
+        </div>
+      </footer>
+
+      <!-- Floating WhatsApp Button -->
+      <a class="btn-press fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_8px_28px_rgba(37,211,102,0.45)] transition-transform duration-200 hover:scale-110" href="https://wa.me/5524998913939?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20aten%C3%A7%C3%A3o%20domiciliar%20da%20INTENSIHOME." target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+        <span class="pulse-soft absolute inset-0 rounded-full bg-[#25D366] opacity-30"></span>
+        <svg class="relative h-7 w-7" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.594 4.466 1.72 6.412L3.2 28.8l6.564-1.686a12.74 12.74 0 0 0 6.236 1.622h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.634-3.75-9.052A12.72 12.72 0 0 0 16.004 3.2zm0 23.376h-.004a10.6 10.6 0 0 1-5.404-1.48l-.388-.23-3.896 1 1.04-3.796-.254-.39a10.61 10.61 0 0 1-1.628-5.68c0-5.868 4.776-10.642 10.648-10.642 2.844 0 5.516 1.108 7.526 3.12a10.58 10.58 0 0 1 3.114 7.53c-.002 5.868-4.778 10.568-10.754 10.568zm5.834-7.962c-.32-.16-1.892-.934-2.186-1.04-.292-.108-.506-.16-.718.16-.212.32-.824 1.04-1.01 1.252-.186.214-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.188.212-.32.32-.534.106-.214.052-.4-.028-.56-.08-.16-.718-1.732-.984-2.372-.26-.622-.522-.538-.718-.548-.186-.008-.4-.01-.612-.01-.214 0-.56.08-.852.4-.294.32-1.118 1.092-1.118 2.664 0 1.572 1.144 3.09 1.304 3.304.16.212 2.252 3.44 5.456 4.824.762.33 1.358.526 1.822.674.766.244 1.462.21 2.012.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.522-.08-.132-.292-.212-.612-.372z"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
